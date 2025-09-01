@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Digital Painting App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Simple Digital Painting App</h1>
+        
+        <div class="controls">
+            <!-- Tool Selection -->
+            <div class="tool-section">
+                <h3>Tools</h3>
+                <div class="tool-buttons">
+                    <button class="tool-btn active" data-tool="paint" title="Paint">
+                        🖌️ Paint
+                    </button>
+                    <button class="tool-btn" data-tool="erase" title="Erase">
+                        🧹 Erase
+                    </button>
+                </div>
+            </div>
+
+            <!-- Brush Size -->
+            <div class="control-section">
+                <h3>Brush Size: <span id="brushSizeDisplay">10</span>px</h3>
+                <input type="range" id="brushSizeSlider" min="1" max="50" value="10" class="slider">
+            </div>
+
+            <!-- Colors -->
+            <div class="control-section">
+                <h3>Colors</h3>
+                <div class="color-palette" id="colorPalette">
+                    <!-- Color buttons will be added by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Clear Button -->
+            <div class="control-section">
+                <button class="btn btn--secondary" id="clearBtn">Clear Canvas</button>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="drawingCanvas" width="800" height="600"></canvas>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
